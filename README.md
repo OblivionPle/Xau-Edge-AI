@@ -1,3 +1,4 @@
+
 # XAU EDGE AI
 ### AI-Assisted Gold Market Analysis & Monitoring Platform
 
@@ -26,6 +27,8 @@ Rather than relying on slow external AI calls for every decision, its core analy
 - **Notifications** — Supports automated Telegram updates and browser notifications.
 
 ## System Architecture
+
+<img width="1850" height="1352" alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/0a5830bb-cb3a-48a2-bf7a-fe5076c5660a" />
 
 The platform follows a full-stack architecture consisting of several interconnected components.
 
